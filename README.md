@@ -17,8 +17,8 @@
 
 ### Random Blog Posts from (dev.to):
 <!-- BLOG-POST-LIST:START -->
+- [Meme Monday](https://dev.to/ben/meme-monday-29ng)
 - [Meme Monday](https://dev.to/ben/meme-monday-4f37)
 - [Meme Monday](https://dev.to/ben/meme-monday-1505)
 - [Meme Monday](https://dev.to/ben/meme-monday-p21)
-- [Long Live Rails](https://dev.to/ben/long-live-rails-3p21)
 <!-- BLOG-POST-LIST:END -->
